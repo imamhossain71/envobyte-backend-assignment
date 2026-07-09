@@ -18,12 +18,12 @@ const contactSchema = new mongoose.Schema(
       required: true,
     },
 
-    isFavorite: {
+    is_favorite: {
       type: Boolean,
       default: false,
     },
 
-    personalNote: {
+    personal_note: {
       type: String,
       default: '',
     },
